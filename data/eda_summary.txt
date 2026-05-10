@@ -1,4 +1,4 @@
-News data shape: (55987, 10)
+News data shape: (55987, 11)
 
 Headline Length Stats:
 count    55987.000000
