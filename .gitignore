@@ -1,0 +1,22 @@
+# Datasets
+data/raw/
+data/processed/
+
+# Documents
+*.docx
+challenge_document.md
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Notebooks
+.ipynb_checkpoints
+
+# IDEs
+.vscode/
+.idea/
+.DS_Store

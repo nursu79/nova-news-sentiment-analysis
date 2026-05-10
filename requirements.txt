@@ -1,0 +1,15 @@
+pandas
+numpy
+matplotlib
+seaborn
+yfinance
+nltk
+textblob
+vaderSentiment
+scipy
+scikit-learn
+pynance
+notebook
+ipykernel
+python-dotenv
+ta-lib

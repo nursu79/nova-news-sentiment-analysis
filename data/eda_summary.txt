@@ -1,0 +1,46 @@
+News data shape: (55987, 10)
+
+Headline Length Stats:
+count    55987.000000
+mean        80.015254
+std         56.126094
+min         12.000000
+25%         42.000000
+50%         63.000000
+75%         91.000000
+max        512.000000
+
+Top 10 Publishers:
+publisher
+Paul Quintaro        228373
+Lisa Levin           186979
+Benzinga Newsdesk    150484
+Charles Gross         96732
+Monica Gerson         82380
+Eddie Staley          57254
+Hal Lindon            49047
+ETF Professor         28489
+Juan Lopez            28438
+Benzinga Staff        28114
+
+Top 20 Keywords:
+stocks: 2381
+week: 1652
+shares: 1642
+trading: 1269
+price: 1013
+target: 952
+companies: 891
+several: 889
+higher: 876
+sales: 791
+market: 733
+lows: 702
+estimate: 698
+session: 684
+maintains: 653
+reports: 609
+yesterday: 590
+moving: 569
+amid: 555
+financial: 527
